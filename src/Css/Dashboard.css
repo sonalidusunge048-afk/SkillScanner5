@@ -1,0 +1,190 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+.navbar {
+    height: 70px;
+    background: #ffffff;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    font-family: "Poppins", sans-serif;
+}
+
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+
+.nav-actions {
+    display: flex;
+    gap: 15px;
+}
+
+
+.ask-btn {
+    padding: 10px 16px;
+    background: #4a6cf7;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.ask-btn:hover {
+    background: #3a58d6;
+}
+
+
+.logout-btn {
+    padding: 10px 16px;
+    background: #f44336;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.logout-btn:hover {
+    background: #d32f2f;
+}
+
+
+.dashboard-container {
+    display: flex;
+    height: 100vh;
+    font-family: "Poppins", sans-serif;
+    background: #f4f6f8;
+}
+
+
+.dashboard-left {
+    width: 40%;
+    padding: 50px;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+
+.dashboard-left h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+
+.subtitle {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+
+.dashboard-left form {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.dashboard-left input,
+.dashboard-left select {
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    outline: none;
+    background: #fafafa;
+}
+
+
+.dashboard-left button {
+    padding: 12px;
+    background: #4a6cf7;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.dashboard-left button:hover {
+    background: #3a58d6;
+}
+
+
+.dashboard-right {
+    width: 60%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+.button-group {
+    margin-top: 30px;
+    padding: 24px 32px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    align-items: stretch;
+}
+
+.button-group h3 {
+    margin: 0 0 8px 0;
+    font-size: 20px;
+    color: #4a6cf7;
+}
+
+.button-group p {
+    font-size: 16px;
+    color: #222;
+    margin-bottom: 8px;
+}
+
+.button-group textarea {
+    min-height: 80px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    resize: vertical;
+}
+
+.button-group button {
+    align-self: flex-end;
+    padding: 10px 24px;
+    background: #4a6cf7;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.2s;
+}
+
+.button-group button:hover {
+    background: #3a58d6;
+}
+
+
+.ai-banner img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+
+.output-box {
+    margin-top: 20px;
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #ddd;
+}
+
+
+.output-box pre {
+    white-space: pre-wrap;
+    font-size: 14px;
+    color: #333;
+}

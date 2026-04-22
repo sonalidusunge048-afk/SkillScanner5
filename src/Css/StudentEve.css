@@ -1,0 +1,79 @@
+.studenteve-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 25px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.studenteve-answers {
+  background: #f9faff;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.studenteve-q {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.studenteve-a {
+  margin-left: 10px;
+  color: #555;
+  background: #eef2ff;
+  padding: 8px 10px;
+  border-radius: 6px;
+}
+
+.studenteve-eval-btn {
+  display: block;
+  margin: 25px auto;
+  padding: 12px 25px;
+  background: linear-gradient(135deg, #4a6cf7, #6a8dff);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.studenteve-eval-btn:hover {
+  background: linear-gradient(135deg, #3b5ce0, #5a7dff);
+  transform: scale(1.05);
+}
+
+.studenteve-eval-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.studenteve-eval-result-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.studenteve-eval-result {
+  width: 100%;
+  max-width: 800px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.studenteve-eval-result pre {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #333;
+}
